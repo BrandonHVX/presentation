@@ -38,6 +38,10 @@ h1, h2, h3, h4, p, ul, ol, blockquote { margin: 0; }
 .home-kicker { margin-bottom: 0.8rem; color: var(--green); font-size: 0.8125rem; font-weight: 750; letter-spacing: 0.09em; text-transform: uppercase; }
 .home-intro .section-title { max-width: 24ch; margin-bottom: 0; line-height: 1.08; }
 .home-lede { max-width: 62ch; margin-top: 1rem; font-size: clamp(1.125rem, 2vw, 1.35rem); line-height: 1.5; }
+.page-heading { margin-bottom: clamp(1.75rem, 3vw, 2.5rem); padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
+.page-heading .section-title { margin-bottom: 0.75rem; }
+.page-summary { max-width: var(--measure); color: var(--muted); font-size: clamp(1.0625rem, 2vw, 1.25rem); line-height: 1.5; }
+.page-summary + .page-summary { margin-top: 0.55rem; }
 .portfolio-heading { margin-top: 2rem; }
 .portfolio-heading .glance-head { margin-top: 0; }
 .portfolio-heading > p { margin-top: 0.35rem; color: var(--muted); }

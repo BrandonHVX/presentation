@@ -35,6 +35,10 @@ export default function CaseStudy() {
       <main>
         <section className="block" id="rewrites">
           <div className="wrap">
+            <header className="page-heading">
+              <p className="home-kicker">Caption Case Study</p>
+              <h2 className="section-title">A Look at the Last 20 Posts: Observations and Ideas</h2>
+            </header>
             <h2 className="section-title">The 20 posts, rewritten</h2>
             <div className="prose">
               {study.rewrites_intro.map((x) => (

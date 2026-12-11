@@ -28,10 +28,12 @@ export default function VideosPage() {
       <main>
         <section className="block" id="videos">
           <div className="wrap">
-            <h2 className="section-title">{videoPage.headline.join(" ")}</h2>
-            <div className="prose">
-              <p>{videoPage.lede}</p>
-            </div>
+            <header className="page-heading">
+              <p className="home-kicker">Past work</p>
+              <h2 className="section-title">Video Highlights</h2>
+              <p className="page-summary">{videoPage.headline.join(" ")}</p>
+              <p className="page-summary">{videoPage.lede}</p>
+            </header>
             <h3 className="glance-head">Five videos, and the version to make for him</h3>
             <div className="prose">
               {(videoPage.intro as string[]).map((x) => (
