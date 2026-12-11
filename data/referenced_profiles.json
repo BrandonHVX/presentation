@@ -1,0 +1,58 @@
+{
+ "read_on": "2026-12-10",
+ "method": "Each profile page was opened on Instagram on the date above. The name, the verified badge and the follower count are as the page showed them. `basis` says why the study takes the account to be the right one.",
+ "profiles": {
+  "stellajean_sj_": {
+   "name": "Stella Jean",
+   "verified": true,
+   "followers": "566K",
+   "basis": "Gilbert's office tagged this account on the published reel."
+  },
+  "thedoctorgallon": {
+   "name": "Steve Gallon III",
+   "verified": false,
+   "followers": "4,012",
+   "basis": "Steve Gallon III's own website links this account. Gilbert's office tagged it on the published reel and on the joint statement on Betty T. Ferguson (post 15). The profile has no bio.",
+   "source": "https://drstevegallon.com/"
+  },
+  "fema": {
+   "name": "Federal Emergency Mgmt Agency",
+   "verified": true,
+   "followers": "195K",
+   "basis": "FEMA lists this account on its own website under `Official FEMA Social Media Accounts`.",
+   "source": "https://www.fema.gov/about/news-multimedia/social-media"
+  },
+  "northmiamifl": {
+   "name": "City of North Miami",
+   "verified": false,
+   "followers": "15.9K",
+   "basis": "The City lists this account on its website, and the profile calls itself `The City of North Miami’s Official IG`. The City's page for the parade names no account for the parade itself.",
+   "source": "https://www.northmiamifl.gov/406/Connect-with-Us"
+  },
+  "toneyfoundation": {
+   "name": "The Toney Foundation",
+   "verified": false,
+   "followers": "2,044",
+   "basis": "Gilbert's office tagged this account on the published reel. The foundation's flyer for the event reads `2nd Annual Toney Foundation Turkey Give Away`."
+  },
+  "malitoney10": {
+   "name": "MALACHI “mali” TONEY",
+   "verified": true,
+   "followers": "484K",
+   "basis": "WSVN and the Miami Herald reported that Malachi Toney handed out turkeys at this giveaway, and the Herald calls the foundation his. Posts on the foundation's grid tag this account.",
+   "source": "https://wsvn.com/sports/college/miami-hurricanes/malachi-toney-turkey-giveaway/"
+  },
+  "barackobama": {
+   "name": "Barack Obama",
+   "verified": true,
+   "followers": "43.3M",
+   "basis": "The profile reads `Dad, husband, President, citizen.`"
+  },
+  "mrhardemon": {
+   "name": "Chairman Keon Hardemon",
+   "verified": true,
+   "followers": "7,523",
+   "basis": "Gilbert's office tagged this account on the published reel."
+  }
+ }
+}

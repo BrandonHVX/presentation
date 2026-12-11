@@ -1,69 +1,42 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main>
+      <section className="block home-intro">
+        <div className="wrap">
+          <p className="home-kicker">Brandon Gines · Public service and community work</p>
+          <h2 className="section-title">Ideas and experience to help serve District 24</h2>
+          <p className="home-lede">
+            I created this site to share ideas and examples from my local-government work that could help Congressman
+            Oliver Gilbert&apos;s office connect with and serve residents of Florida&apos;s 24th Congressional District.
           </p>
+          <div className="portfolio-heading">
+            <h3 className="glance-head">Explore the work</h3>
+            <p>Two examples of how I can contribute to public communication and community engagement.</p>
+          </div>
+          <nav className="portfolio-links" aria-label="Explore the work">
+            <Link href="/case-study">
+              <span className="portfolio-type">Caption study</span>
+              <strong>A Look at the Last 20 Posts: Observations and Ideas</strong>
+              <span>A study of 20 Instagram posts, with proposed caption rewrites and recommendations.</span>
+              <span className="portfolio-action">Read the case study <span aria-hidden="true">→</span></span>
+            </Link>
+            <Link href="/videos">
+              <span className="portfolio-type">Past work</span>
+              <strong>Video Highlights</strong>
+              <span>Examples of past videos and ideas for adapting them to serve the district.</span>
+              <span className="portfolio-action">Explore the videos <span aria-hidden="true">→</span></span>
+            </Link>
+          </nav>
+          <div className="prose home-note">
+            <p>
+              The caption rewrites are ideas for discussion; they were not written or approved by Congressman Gilbert
+              or his office, and have not been posted.
+            </p>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+    </main>
   );
 }
