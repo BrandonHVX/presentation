@@ -44,6 +44,9 @@ h1, h2, h3, h4, p, ul, ol, blockquote { margin: 0; }
 .portfolio-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; margin-top: 1rem; }
 .portfolio-links a { display: grid; align-content: start; gap: 0.5rem; padding: 1.25rem; border: 1px solid var(--line); border-top: 4px solid var(--green); background: var(--wash); color: var(--ink); text-decoration: none; }
 .portfolio-links a:hover { background: #fff; box-shadow: inset 0 0 0 2px var(--green); }
+.portfolio-thumb { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: var(--line); }
+.portfolio-thumb img { object-fit: cover; }
+.portfolio-thumb.case-study-thumb img { object-position: center 32%; }
 .portfolio-links strong { font: 750 1.35rem/1.15 var(--display); font-stretch: 80%; }
 .portfolio-links span { color: var(--muted); font-size: 0.9375rem; }
 .portfolio-links .portfolio-type { color: var(--green); font-size: 0.75rem; font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; }

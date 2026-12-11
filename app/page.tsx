@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Home() {
@@ -17,12 +18,28 @@ export default function Home() {
           </div>
           <nav className="portfolio-links" aria-label="Explore the work">
             <Link href="/case-study">
+              <span className="portfolio-thumb case-study-thumb">
+                <Image
+                  src="/thumbs/01.jpg"
+                  alt=""
+                  fill
+                  sizes="(max-width: 48rem) 100vw, 50vw"
+                />
+              </span>
               <span className="portfolio-type">Caption study</span>
               <strong>A Look at the Last 20 Posts: Observations and Ideas</strong>
               <span>A study of 20 Instagram posts, with proposed caption rewrites and recommendations.</span>
               <span className="portfolio-action">Read the case study <span aria-hidden="true">→</span></span>
             </Link>
             <Link href="/videos">
+              <span className="portfolio-thumb">
+                <Image
+                  src="/videos/safe-streets.jpg"
+                  alt=""
+                  fill
+                  sizes="(max-width: 48rem) 100vw, 50vw"
+                />
+              </span>
               <span className="portfolio-type">Past work</span>
               <strong>Video Highlights</strong>
               <span>Examples of past videos and ideas for adapting them to serve the district.</span>
