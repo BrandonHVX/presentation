@@ -24,7 +24,7 @@ export function SiteHero() {
             Caption Case Study
           </Link>
           <Link className="quiet" href="/videos">
-            Video work
+            Video Highlights
           </Link>
         </nav>
       </div>
